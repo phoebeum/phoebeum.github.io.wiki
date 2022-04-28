@@ -5,20 +5,20 @@ IPv4 Address 192.168.1.25
 IPv4 Address 192.168.1.49   
          DNS 192.168.1.1  
 ## **Root2**
-IPv4 Address 192.168.1.40   
+IPv4 Address 192.168.1.23   
          DNS 192.168.1.1  
 ## **Root3**
-IPv4 Address 192.168.1.40   
+IPv4 Address 192.168.1.34   
          DNS 192.168.1.1  
 ## **Root4**
-IPv4 Address 192.168.1.40   
+IPv4 Address 192.168.1.35   
          DNS 192.168.1.1  
 ## **Root5**
-IPv4 Address 192.168.1.40   
+IPv4 Address 192.168.1.39   
          DNS 192.168.1.1  
 ## **Root6**
 IPv4 Address 192.168.1.40   
          DNS 192.168.1.1   
 ## **Root7**
-IPv4 Address 192.168.1.40   
+IPv4 Address 192.168.1.   
          DNS 192.168.1.1  
