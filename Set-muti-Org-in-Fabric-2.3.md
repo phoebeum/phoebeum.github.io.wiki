@@ -41,3 +41,8 @@ Every org need config, if org has mutiple peer, change number in Template Count.
     Users:
       Count: 1
 ```
+3.Gnerate identity file   
+`./cryptogen generate --config=crypto-config.yaml --output=crypto-config`   
+Verify identity file   
+`tree crypto-config`   
+
