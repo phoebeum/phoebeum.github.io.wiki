@@ -45,4 +45,7 @@ Every org need config, if org has mutiple peer, change number in Template Count.
 `./cryptogen generate --config=crypto-config.yaml --output=crypto-config`   
 Verify identity file   
 `tree crypto-config`   
+4.Edit config file   
+edit configtx.yaml   
+
 
