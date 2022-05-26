@@ -1,4 +1,4 @@
-##Install Protobuf on Ubuntu 20.04
+##  Install Protobuf on Ubuntu 20.04
 ```
 1. sudo apt-get install autoconf automake libtool curl make g++ unzip -y
 2. Download the appropriate release here:
