@@ -12,3 +12,8 @@ which protoc
 sudo ldconfig
 protoc --version
 ```
+## Install gRPC on Ubuntu 20.04
+```
+sudo apt-get install golang
+go get -u google.golang.org/grpc
+```
