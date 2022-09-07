@@ -47,5 +47,6 @@ Verify identity file
 `tree crypto-config`   
 4.Edit config file   
 edit configtx.yaml   
-
+重启网卡
+`sudo /etc/init.d/network-manager restart`
 
