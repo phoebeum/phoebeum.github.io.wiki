@@ -50,6 +50,10 @@ edit configtx.yaml
 重启网卡
 `sudo /etc/init.d/network-manager restart`
 ```
+mkdir multiple-deployment
+cd multiple-deployment
+```   
+```
 version: '2'
 
 services:
